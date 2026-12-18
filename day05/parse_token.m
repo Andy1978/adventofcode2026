@@ -32,5 +32,5 @@ function [op, digits] = parse_token (t)
     return
   endif
   
-  error ("token %s ist unbekannt", t)
+  error ("token %s unkown", t)
 endfunction
